@@ -1,4 +1,4 @@
-Semana 1 - Aula 1 e 2 - 28/Fev/2020
+Semana 2 - Aula 1 e 2 - 2/Mar/2020
 ====================================
 - Apresentação da disciplina
 - Regras de Avaliação
@@ -42,3 +42,19 @@ Leitura:
 - Essential .NET: Cap. 4 (metadata)
 - CLR via C#: Caps. 1 e 2
 
+Semana 2 - Aula 3 - 3/Mar/2020
+====================================
+
+- Exemplo: classes `Point` e `TestPoint`; ferramentas de compilação; visualização da metadata usando a ferramenta `ildasm`
+- Constituição das tabelas de metadata; três tipos de tabelas: _definition_, _reference_, e _manifest tables_
+- Assemblies, manifestos e Módulos
+- Processamento de CIL (_Common Intermediate Language_)
+  - Arquitetura (concetual) baseada em stack
+  - Estado de execução
+    - argumentos (tabela Args) e variáveis locais (tabela Locs)
+    - stack de avaliação
+
+Leitura:
+
+- Essential .NET: Cap. 4 (metadata)
+- CLR via C#: Caps. 1 e 2
