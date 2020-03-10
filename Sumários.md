@@ -104,7 +104,5 @@ Semana 4 - Aula 7 e 8 - 16/Mar/2020
 
 
 - 2ª Parte da aula é Prática
-
-
-
+  - esclarecimentos de dúvidas sobre exercícios 2 a 4 no Wiki **Exercícios**
 
