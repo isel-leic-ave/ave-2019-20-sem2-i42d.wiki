@@ -84,6 +84,22 @@ CLR via C#: Caps. 1 e 2
 Semana 3 - Aula 6 - 10/Mar/2020
 ====================================
 
+- Loader (slide 37 de `ave-01-CLI.pdf`)
+- Compilação _Just-In-Time_ (slide 32 de `ave-01-CLI.pdf`)
+- Modelos _unmanaged_ vs._managed_
+  - Cenário 1: usando bibliotecas de ligação estáticas (lib) em C++
+  - Cenário 2: usando bibliotecas de ligação dinâmica (dll) em C++
+  - Cenário 3: modelo _managed_ em C#
+  - Discussão dos problemas de compatibilidade binária existente nos Cenários 1 e 2
+- Introdução ao estudo do _Common Type System_ (CTS)
+  - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+- **T.P.C.** - Resolver exercícios 1 a 4 no Wiki **Exercícios**
+
+Leitura:
+
+Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
+CLR via C#: Caps. 1 e 2
+
 
 Semana 4 - Aula 7 e 8 - 16/Mar/2020
 ====================================
