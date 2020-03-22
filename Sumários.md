@@ -110,7 +110,7 @@ _Não houve aula (suspensão de aulas devido ao surto de COVID-19)_
 Semana 5 - Aula 7 e 8 - 23/Mar/2020
 ====================================
 
-- Propriedades _parameter less_; análise do CIL gerado
+- Propriedades _parameter less_, automáticas (C# 3.0) e _indexers_ (_parameter full_); análise do CIL gerado
 - Introdução ao estudo do _Common Type System_ (CTS) e Reflexão
   - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
   - O tipo `System.Type`
