@@ -99,10 +99,42 @@ Essential .NET: Cap. 4 (metadata), sec. 4.1 Programming with Type
 CLR via C#: Caps. 1 e 2
 
 
-Semana 4 - Aula 7 e 8 - 16/Mar/2020
+Semana 4 - 16/Mar/2020
+====================================
+_Não houve aula (suspensão de aulas devido ao surto de COVID-19)_
+
+Semana 4 - 17/Mar/2020
+====================================
+_Não houve aula (suspensão de aulas devido ao surto de COVID-19)_
+
+Semana 5 - Aula 7 e 8 - 23/Mar/2020
 ====================================
 
+- Propriedades _parameter less_; análise do CIL gerado
+- Introdução ao estudo do _Common Type System_ (CTS) e Reflexão
+  - _Layout_ de um objecto, detalhe do cabeçalho e estrutura com informação do tipo (RTTI - _Runtime Type Information_) - ver slides 10 e 11 de `sessao_-_CTS1.pdf`
+  - O tipo `System.Type`
+  - método `Object::GetType` e operador `typeof`
+  - Classe `Activator`
+- _Reflection Object Model_
+  - `Type::GetMembers`, `MemberInfo` e `BindingFlags`
+  - `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
+  - _Custom Attributes_; 
+    - Papel dos _custom attributes_ como forma de expressão de intenções
+    - Definição de novos atributos:
+      - Parâmetros de atributos com e sem nome
+      - Persistência dos _custom attributes_ na metadata
+    - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
+  - Comparação entre _custom attibutes_ e anotações Java
+  - Inspeção de _custom attributes_ em tempo de execução
+  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
 
-- 2ª Parte da aula é Prática
-  - esclarecimentos de dúvidas sobre exercícios 2 a 4 no Wiki **Exercícios**
+Leitura:
 
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
+
+Semana 5 - Aula 9 - 24/Mar/2020
+====================================
+
+- Conclusão do estudo de _Custom Attributes_
+- Exercícios
