@@ -122,12 +122,11 @@ Semana 5 - Aula 7 e 8 - 23/Mar/2020
   - _Custom Attributes_; 
     - Papel dos _custom attributes_ como forma de expressão de intenções
     - Definição de novos atributos:
-      - Parâmetros de atributos com e sem nome
+      - Parâmetros de atributos
       - Persistência dos _custom attributes_ na metadata
-    - `AttributeUsageAttribute` => restrição sobre o `target` e `AllowMultiple`
   - Comparação entre _custom attibutes_ e anotações Java
   - Inspeção de _custom attributes_ em tempo de execução
-  - `IsDefined()`, `GetCustomAttribute()` e `GetCustomAttributes()`
+    - `GetCustomAttribute()` e `GetCustomAttributes()`
 
 Leitura:
 
@@ -136,5 +135,12 @@ Leitura:
 Semana 5 - Aula 9 - 24/Mar/2020
 ====================================
 
-- Conclusão do estudo de _Custom Attributes_
-- Exercícios
+- Exemplo de utilização de _Custom Attributes_
+- Aula Prática para apoio ao 1.º Trabalho
+
+Semana 5 - Aula 10 - 26/Mar/2020 - 17:00-18:30
+====================================
+
+- Aula Prática (de compensação) para apoio ao 1.º Trabalho
+
+
