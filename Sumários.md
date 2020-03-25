@@ -132,11 +132,17 @@ Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
 
+
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+https://videoconf-colibri.zoom.us/rec/share/7MEvFo7r7D9JcKPLzmXHXfIxD727eaa8hiQbr_texU1X1BjCxKZ6Vwbmxh1X3zej
+
 Semana 5 - Aula 9 - 24/Mar/2020
 ====================================
 
 - Exemplo de utilização de _Custom Attributes_
 - Aula Prática para apoio ao 1.º Trabalho
+
+**A aula (acidentalmente) não foi gravada.**
 
 Semana 5 - Aula 10 - 26/Mar/2020 - 17:00-18:30
 ====================================
