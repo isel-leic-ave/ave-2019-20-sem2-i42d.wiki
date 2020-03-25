@@ -134,7 +134,8 @@ Leitura:
 
 
 **Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
-https://videoconf-colibri.zoom.us/rec/share/7MEvFo7r7D9JcKPLzmXHXfIxD727eaa8hiQbr_texU1X1BjCxKZ6Vwbmxh1X3zej
+
+[https://videoconf-colibri.zoom.us/rec/share/7MEvFo7r7D9JcKPLzmXHXfIxD727eaa8hiQbr_texU1X1BjCxKZ6Vwbmxh1X3zej](https://videoconf-colibri.zoom.us/rec/share/7MEvFo7r7D9JcKPLzmXHXfIxD727eaa8hiQbr_texU1X1BjCxKZ6Vwbmxh1X3zej)
 
 Semana 5 - Aula 9 - 24/Mar/2020
 ====================================
