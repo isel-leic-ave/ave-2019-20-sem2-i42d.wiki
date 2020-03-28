@@ -141,14 +141,14 @@ Semana 5 - Aula 9 - 24/Mar/2020
 ====================================
 
 - Exemplo de utilização de _Custom Attributes_
-- **Aula Prática para apoio ao 1.º Trabalho**
+- Aula Prática para apoio ao 1.º Trabalho
 
 **A aula (acidentalmente) não foi gravada.**
 
 Semana 5 - Aula 10 - 26/Mar/2020 - 17:00-18:30
 ====================================
 
-- **Aula Prática (de compensação) para apoio ao 1.º Trabalho**
+- Aula Prática (de compensação) para apoio ao 1.º Trabalho
 
 
 Semana 6 - Aula 11 e 12 - 30/Mar/2020
@@ -159,11 +159,11 @@ Semana 6 - Aula 11 e 12 - 30/Mar/2020
 Semana 6 - Aula 13 - 31/Mar/2020
 ====================================
 
-- **Aula Prática para apoio ao 1.º Trabalho**
+- Aula Prática para apoio ao 1.º Trabalho
 
 
 Semana 6 - Aula 14 - 2/Abr/2020 - 17:00-18:30
 ====================================
 
-- **Aula Prática (de compensação) para apoio ao 1.º Trabalho**
+- Aula Prática (de compensação) para apoio ao 1.º Trabalho
 
