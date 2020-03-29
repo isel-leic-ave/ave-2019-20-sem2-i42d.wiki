@@ -171,7 +171,7 @@ Semana 6 - Aula 11 e 12 - 30/Mar/2020
 Leitura:
 
 - Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
-
+- MSDN (`System.Reflection.Emit`)
 
 Semana 6 - Aula 13 - 31/Mar/2020
 ====================================
