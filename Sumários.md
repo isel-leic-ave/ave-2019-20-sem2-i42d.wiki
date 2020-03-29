@@ -116,6 +116,7 @@ Semana 5 - Aula 7 e 8 - 23/Mar/2020
   - O tipo `System.Type`
   - método `Object::GetType` e operador `typeof`
   - Classe `Activator`
+  - Métodos `IsSubclassOf` e `IsAssignableFrom`
 - _Reflection Object Model_
   - `Type::GetMembers`, `MemberInfo` e `BindingFlags`
   - `PropertyInfo`, `FieldInfo`, `MethodInfo` e `ConstructorInfo`
@@ -153,7 +154,23 @@ Semana 5 - Aula 10 - 26/Mar/2020 - 17:00-18:30
 
 Semana 6 - Aula 11 e 12 - 30/Mar/2020
 ====================================
-- ...
+- Conclusão do estudo de _custom attributes_
+  - Definição de atributos; construtores e _named parameters_ (pares chave-valor)
+  - Persistência dos _custom attributes_ na metadata
+  - Inspeção de _custom attributes_ em tempo de execução
+    - `IsDefined()` versus `GetCustomAttribute()` e `GetCustomAttributes()`
+  - Atributo `AttributeUsageAttribute`; restrição sobre o `target` e `AllowMultiple`; definição de parâmetros (diapositivos 16-22 de Reflexao.pdf aula anterior)
+- Estudo do _Common Type System_ (CTS)
+  - Distinção entre tipos valor vs, tipos referência e valor vs. instância
+  - manipulação de tipos referência e tipos valor
+- Geração de código intermédio (em tempo de execução ou não); motivação; Modelo de objectos de `System.Reflection.Emit`: `AssemblyBuilder`, `ModuleBuilder`, `TypeBuilder`, `MethodBuidler` e `ILGenerator`
+  - Exercício: Gerar em IL uma classe contendo o método `Main` que imprime `"Hello World!"`
+- **T.P.C.** - Resolver exercício 5, 6 e 7 no Wiki **Exercícios**
+
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type, 4.2 Programming Metadata, 4.3 Special Methods, 4.4 Metadata Extensibility
 
 
 Semana 6 - Aula 13 - 31/Mar/2020
