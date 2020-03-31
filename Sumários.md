@@ -167,6 +167,9 @@ Semana 6 - Aula 11 e 12 - 30/Mar/2020
   - Exercício: Gerar em IL uma classe contendo o método `Main` que imprime `"Hello World!"`
 - **T.P.C.** - Resolver exercício 5, 6 e 7 no Wiki **Exercícios**
 
+**Link para Aula gravada na Zoom cloud (Disponível por 30 dias apenas):**
+
+[https://videoconf-colibri.zoom.us/rec/share/wuVQAYD02ltIUI2W-nHdAu0tGpvAeaa80SUdrvcOnkyhW_BZV4eM54vr83KBvfQe?startTime=1585557330000](https://videoconf-colibri.zoom.us/rec/share/wuVQAYD02ltIUI2W-nHdAu0tGpvAeaa80SUdrvcOnkyhW_BZV4eM54vr83KBvfQe?startTime=1585557330000)
 
 Leitura:
 
