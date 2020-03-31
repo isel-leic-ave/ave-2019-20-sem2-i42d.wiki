@@ -17,3 +17,16 @@ Considere o código fonte em [Sum.cs](https://github.com/nleite-isel/ave-2018-19
     - `ilasm Sum.il /EXE /OUTPUT=Sum2.exe`
   - Execute a nova aplicação
   - Verifique a nova aplicação com o `peverify.exe` e analise o resultado
+
+# Exercício 05
+Escreva a classe `Student` com os seguintes membros:
+  - propriedades _get/set_ (o _setter_ é privado): `string Name`, `int Number`
+  - Construtores: `Student()`, `Student(int nr, string name)`
+
+Realize um programa de teste que cria objetos `Student` e imprime a sua informação na consola. Realize um programa que faz introspeção (usando o _namespace_ `System.Reflection`) à classe `Student`; deve obter o representante do tipo (`typeof(Student`)) e de seguida apresentar na consola todos os membros públicos (propriedades e construtores) definidos no tipo `Student`.
+
+# Exercício 06
+O método `GetAssembly(Type t)` de `Assembly` ([Assembly.GetAssembly(Type t)](https://msdn.microsoft.com/en-us/library/system.reflection.assembly.getassembly(v=vs.110).aspx)) retorna um representante do componente (`Assembly`) onde foi definido o tipo `t`. Usando este método e ainda o `GetTypes()` implemente a função utilitária `List<Type> GetDerivedTypesOf(Type t)` que retorna uma lista com todos os tipos que estendam direta ou indiretamente de `t`.
+
+# Exercício 07
+Considere a classe `Student` presente em [Exercicio7.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/Exercicio7.cs). Implemente a classe `ValidatorAttribute` (presente em [ValidatorAttribute.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/ValidatorAttribute.cs)) que corresponde ao atributo aplicado à propriedade `Nr`. Além de escrever esta classe, complete também a classe `NumberValidator` de acordo com a sugestão de implementação presente nos comentários da classe.
