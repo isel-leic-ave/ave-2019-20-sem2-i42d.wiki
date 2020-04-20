@@ -210,3 +210,35 @@ Semana 7 - Aula 16 - 16/Abr/2020 - 17:00-18:30
 ====================================
 
 - Aula Prática (de compensação) para apoio ao 2.º Trabalho
+
+
+Semana 8 - Aula 18 e 19 - 20/Abr/2020
+====================================
+
+- Conclusão da aula anterior
+  - Implementação de um _logger_ usando emissão de código IL
+- Realização de testes de desempenho: classe `NBench`
+  - Considerações a ter nos testes de desempenho
+- Reflexão, Informação de tipo e Carregamento de _assemblies_ 
+  - Tipo `RuntimeTypeHandle`
+  - Métodos `Assembly::LoadFrom`, `Assembly::Load` e `GetTypes`; _probing_; _Global Assembly Cache_
+
+Leitura:
+
+- MSDN (`System.Reflection.Emit`)
+- CLR Via C#, Ch. 23 - _Assembly Loading_
+- [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
+
+
+Semana 8 - Aula 20 - 21/Abr/2020
+====================================
+
+- Aula Prática para apoio ao 2.º Trabalho
+
+
+Semana 8 - 23/Abr/2020 - 17:00-18:30
+====================================
+
+- Aula de dúvidas para apoio ao 2.º Trabalho
+
+
