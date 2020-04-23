@@ -212,7 +212,7 @@ Semana 7 - Aula 16 - 16/Abr/2020 - 17:00-18:30
 - Aula Prática (de compensação) para apoio ao 2.º Trabalho
 
 
-Semana 8 - Aula 18 e 19 - 20/Abr/2020
+Semana 8 - Aula 17 e 18 - 20/Abr/2020
 ====================================
 
 - Conclusão da aula anterior
@@ -230,7 +230,7 @@ Leitura:
 - [Best Practices for Assembly Loading](https://docs.microsoft.com/en-us/dotnet/framework/deployment/best-practices-for-assembly-loading) 
 
 
-Semana 8 - Aula 20 - 21/Abr/2020
+Semana 8 - Aula 19 - 21/Abr/2020
 ====================================
 
 - Aula Prática para apoio ao 2.º Trabalho
