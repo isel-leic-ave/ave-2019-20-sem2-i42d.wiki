@@ -242,3 +242,42 @@ Semana 8 - 23/Abr/2020 - 17:00-18:30
 - Aula de dúvidas para apoio ao 2.º Trabalho
 
 
+Semana 9 - Aula 20 e 21 - 27/Abr/2020
+====================================
+
+- Conclusão da aula anterior.
+- Coerção de tipos dinâmica, _down-casting_ e _side-casting_
+- Operadores `isinst` e `castclass`
+- `initobj` e `newobj`
+- _box_ e _unbox_
+  - Exemplo com tipo valor implementando métodos de instância
+  - Inexistência de compatibilidade binária entre dois tipos valor definidos pelo utilizador (`struct`)
+  - Detalhe das operações `box` e `unbox.any`
+- **T.P.C.** - Resolver exercícios 8 e 10 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Sec. 4.1 Programming with Type
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+- [https://stackoverflow.com/questions/39914845/why-does-unbox-any-not-provide-a-helpful-exception-text-the-way-castclass-do](https://stackoverflow.com/questions/39914845/why-does-unbox-any-not-provide-a-helpful-exception-text-the-way-castclass-do)
+- [https://stackoverflow.com/questions/1583050/performance-surprise-with-as-and-nullable-types](https://stackoverflow.com/questions/1583050/performance-surprise-with-as-and-nullable-types)
+- [https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.unbox_any?redirectedfrom=MSDN&view=netcore-3.1](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.opcodes.unbox_any?redirectedfrom=MSDN&view=netcore-3.1)
+
+
+Semana 9 - Aula 22 - 28/Abr/2020
+====================================
+
+- Aula Prática para apoio ao 2.º Trabalho
+
+
+
+
+
+
+Semana 9 - 30/Abr/2020 - 17:00-18:30
+====================================
+
+- Aula de dúvidas para apoio ao 2.º Trabalho
+
+
+
