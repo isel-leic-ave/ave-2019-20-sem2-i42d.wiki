@@ -30,3 +30,51 @@ O método `GetAssembly(Type t)` de `Assembly` ([Assembly.GetAssembly(Type t)](ht
 
 # Exercício 07
 Considere a classe `Student` presente em [Exercicio7.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/Exercicio7.cs). Implemente a classe `ValidatorAttribute` (presente em [ValidatorAttribute.cs](https://github.com/isel-leic-ave/ave-2018-19-sem2-i42d/blob/master/Exercicios/Exercicios/ValidatorAttribute.cs)) que corresponde ao atributo aplicado à propriedade `Nr`. Além de escrever esta classe, complete também a classe `NumberValidator` de acordo com a sugestão de implementação presente nos comentários da classe.
+
+
+# Exercício 08
+
+> 1. class Sammy : Attribute { public int Nr { get; set; } }  
+> 2. [Sammy(Nr = 71)] class Game { }  
+> 3. [Sammy(Nr = App.Foo())] class Deal { }  
+> 4. public class App {  
+> 5. &nbsp;&nbsp;public static int Foo() { return 17; }  
+> 6. &nbsp;&nbsp;static void Main() {  
+> 7. &nbsp;&nbsp;&nbsp;&nbsp;typeof(Game).GetCustomAttribute<Sammy>().Nr = 19;  
+> 8. &nbsp;&nbsp;&nbsp;&nbsp;Console.WriteLine(typeof(Game).GetCustomAttribute<Sammy>().Nr);  
+> 9. &nbsp;&nbsp;}  
+> 10. }
+
+Para a definição dada de `Sammy`, `Game`, `Deal` e `App`:  
+a) __ a instrução da linha 3 dá erro de compilação.  
+b) __ a instrução da linha 8 retorna 71.  
+c) __ a instrução da linha 7 lança uma excepção.  
+d) __ a instrução `(new Sammy()).Nr = 15;` dá erro de compilação.
+
+# Exercício 09
+
+> interface IBean {  
+> &nbsp;&nbsp;void Set(int v);  
+> &nbsp;&nbsp;int Get();  
+> }   
+> struct S : IBean {   
+> &nbsp;&nbsp;public int x;   
+> &nbsp;&nbsp;public void Set(int v) { this.x = v; }  
+> &nbsp;&nbsp;public int Get() { return this.x; }  
+> }
+
+Dadas as variáveis `s` e `i` definidas pelas expressões: `S s = new S(); IBean i = s;`  
+a) __ A execução de `((IBean) s).Set(11); Console.WriteLine(s.x);` tem o _output_ 11.  
+b) __ A execução de `((S) i).Set(11); Console.WriteLine(i.Get());`  tem o _output_ 11.  
+c) __ A execução de `s.x = 11; Console.WriteLine(i.Get());` tem o _output_ 11.  
+d) __ A execução de `s.Set(11); Console.WriteLine(i.Get());` tem o _output_ 11.
+
+# Exercício 10
+
+Com as classes do espaço de nomes `Reflection.Emit`...  
+(a) ____ é possível acrescentar métodos a classes já existentes.  
+(b) ____ é possível acrescentar novos tipos num assembly existente.  
+(c) ____ é possível gerar mais do que uma definição de um tipo no presente _assembly_ dinâmico.  
+(d) ____ é possível usar um tipo gerado num _assembly_ dinâmico mesmo que não se guarde a referência para a instância de `Type` na altura da geração.  
+
+
