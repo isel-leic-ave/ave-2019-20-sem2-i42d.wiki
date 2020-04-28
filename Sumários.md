@@ -270,10 +270,6 @@ Semana 9 - Aula 22 - 28/Abr/2020
 - Aula Prática para apoio ao 2.º Trabalho
 
 
-
-
-
-
 Semana 9 - 30/Abr/2020 - 17:00-18:30
 ====================================
 
