@@ -290,9 +290,18 @@ Semana 10 - Aula 23 e 24 - 4/Mai/2020
 - Implementação de igualdade em objetos e valores
   - Método `Equals` em `System.ValueType`
   - Cuidados a ter na redefinição do método `Equals`
-- Cuidados a ter na redefinição do método `GetHashCode`
-
 - **T.P.C.** - Resolver exercício 9 no Wiki **Exercícios**
+
+Leitura:
+
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+Leitura:
+
+Semana 10 - Aula 25 - 5/Mai/2020
+====================================
+
+- Cuidados a ter na redefinição do método `GetHashCode`
+- ...
 
 Leitura:
 
@@ -306,9 +315,3 @@ Leitura:
   - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
-
-Semana 10 - Aula 25 - 5/Mai/2020
-====================================
-
-
-
