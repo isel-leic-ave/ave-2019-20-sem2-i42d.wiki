@@ -301,7 +301,7 @@ Semana 10 - Aula 25 - 5/Mai/2020
 ====================================
 
 - Cuidados a ter na redefinição do método `GetHashCode`
-- ...
+- Redefinição (_override_) de métodos de `System.Object` em tipos valor e cuidados a ter para eliminar operações de _boxing_ 
 
 Leitura:
 
