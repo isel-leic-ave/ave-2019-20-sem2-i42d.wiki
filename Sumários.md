@@ -294,7 +294,7 @@ Semana 10 - Aula 23 e 24 - 4/Mai/2020
 
 Leitura:
 
-- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.4 Boxing
+- Essential .NET: Secs. 3.1 Type Fundamentals, 5.1 Objects and Values, 5.2 Vars, Args and Fields, 5.3 Equivalence vs Identity, 5.4 Boxing
 
 
 Semana 10 - Aula 25 - 5/Mai/2020
@@ -302,6 +302,8 @@ Semana 10 - Aula 25 - 5/Mai/2020
 
 - Cuidados a ter na redefinição do método `GetHashCode`
 - Redefinição (_override_) de métodos de `System.Object` em tipos valor e cuidados a ter para eliminar operações de _boxing_ 
+
+- **T.P.C.** - Resolver exercício 11 no Wiki **Exercícios**
 
 Leitura:
 
@@ -315,3 +317,33 @@ Leitura:
   - [https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly](https://stackoverflow.com/questions/9009760/implementing-gethashcode-correctly)
   - [https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode](https://stackoverflow.com/questions/720177/default-implementation-for-object-gethashcode)
   - [https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key](https://stackoverflow.com/questions/2975612/what-happens-when-hash-collision-happens-in-dictionary-key)
+
+
+Semana 11 - Aula 26 e 27 - 11/Mai/2020
+====================================
+
+- Compilação JIT, tabela de métodos e _stubs_
+  - Tabela de métodos e `CORINFO_CLASS_STRUCT`
+  - Tipo `System.Object` - métodos de instância virtuais (`ToString`, `Equals`, `GetHashCode` e `Finalize`) e não virtuais (`GetType`)
+  - Evidenciar o `this` como o 1.º argumento passado a um método de instância
+  - Instruções `call` (despacho estático) e `callvirt` (despacho dinâmico);  
+  - Demonstração da chamada a um método da base virtual com a instrução `callvirt`, resultando num ciclo infinito
+  - Demonstração da verificação feita por `callvirt`
+  - Detalhe do código _assembly_ gerado para despacho estático (endereço do método) e despacho dinâmico (baseado em _offset_ do método)
+  - Atributos de métodos: `virtual`, `abstract` e `override`
+- **T.P.C.** - Resolver exercício 12 no Wiki **Exercícios** 
+
+
+Leitura:
+
+- Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilatio
+- Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocationn
+
+
+
+
+Semana 11 - Aula 28 - 12/Mai/2020
+====================================
+
+
+
