@@ -339,11 +339,19 @@ Leitura:
 - Compilação JIT, tabela de métodos e _stubs_ - D. Box Sec. 6.1 JIT Compilatio
 - Despacho estático vs Dinâmico (`call` e `callvirt` (validação do _target_)) - D. Box Sec. 6.2 Method Invocationn
 
-
-
-
 Semana 11 - Aula 28 - 12/Mai/2020
 ====================================
 
+- Conclusão da análise do exemplo da aula anterior
+- Introdução ao _delegates_
+  - _Delegates_ em C#
+- Associação de métodos a _delegates_
+  - Métodos estáticos e de instância
+- _lambda functions_
+  - exemplo
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 
 
