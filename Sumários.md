@@ -354,4 +354,35 @@ Leitura:
 
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 
+Semana 12 - Aula 29 e 30 - 18/Mai/2020
+====================================
+- Continuação do estudo dos delegates
+  - _Delegates_ anónimos e _lambda functions_
+  - _Delegates_ genéricos: `Action`, `Func`, `Predicate` e `Converter`; exemplos.
+- Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
+- Interface `IDisposable`; 
+- Primitiva `using`;
+- Iteradores _eager_ e _lazy_; keyword `yield`; aspetos de implementação de iteradores que usam construção `yield`
+- Exemplos usando iteradores
+- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
 
+**Exercícios**
+- Resolver Exercício 13 e 14 (ver Wiki)
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+
+
+
+Semana 12 - Aula 31 - 19/Mai/2020
+====================================
+
+- Aula Prática para apoio ao 3.º Trabalho
+
+
+Semana 12 - 21/Mai/2020 - 17:00-18:30
+====================================
+
+- Aula de dúvidas para apoio ao 3.º Trabalho
