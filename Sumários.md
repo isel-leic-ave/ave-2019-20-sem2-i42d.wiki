@@ -356,18 +356,12 @@ Leitura:
 
 Semana 12 - Aula 29 e 30 - 18/Mai/2020
 ====================================
-- Continuação do estudo dos delegates
+- Continuação do estudo dos _delegates_
   - _Delegates_ anónimos e _lambda functions_
   - _Delegates_ genéricos: `Action`, `Func`, `Predicate` e `Converter`; exemplos.
-- Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
-- Interface `IDisposable`; 
-- Primitiva `using`;
-- Iteradores _eager_ e _lazy_; keyword `yield`; aspetos de implementação de iteradores que usam construção `yield`
-- Exemplos usando iteradores
-- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
+- Análise do código gerado quando se cria e invoca um _delegate_; método `Invoke` e opcode `ldftn`
+- Análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático; captura de contexto
 
-**Exercícios**
-- Resolver Exercício 13 e 14 (ver Wiki)
 
 Leitura:
 
