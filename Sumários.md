@@ -368,6 +368,11 @@ Leitura:
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
 - Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
 
+Ligações:
+- _Delegate_ [Action](https://docs.microsoft.com/en-us/dotnet/api/system.action?view=netframework-4.8)
+- _Delegate_ [Func](https://docs.microsoft.com/en-us/dotnet/api/system.func-1?view=netframework-4.8)
+- _Delegate_ [Predicate](https://docs.microsoft.com/en-us/dotnet/api/system.predicate-1?view=netframework-4.8)
+- _Delegate_ [Converter](https://docs.microsoft.com/en-us/dotnet/api/system.converter-2?view=netframework-4.8)
 
 
 Semana 12 - Aula 31 - 19/Mai/2020
