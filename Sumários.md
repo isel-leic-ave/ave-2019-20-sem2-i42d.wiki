@@ -394,7 +394,6 @@ Semana 13 - Aula 32 e 33 - 25/Mai/2020
 - _Delegates_ anónimos e _lambda functions_
     - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
     - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
-
 - Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
 - Interface `IDisposable`; 
 - Primitiva `using`; código IL gerado quando se usa esta primitiva
