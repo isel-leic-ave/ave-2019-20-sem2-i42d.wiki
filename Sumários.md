@@ -389,7 +389,22 @@ Semana 12 - 21/Mai/2020 - 17:00-18:30
 
 Semana 13 - Aula 32 e 33 - 25/Mai/2020
 ====================================
-- ...
+- Continuação do estudo dos _delegates_
+- Classes `Delegate` e `MulticastDelegate`; método `object DynamicInvoke(params object[] args)`
+- _Delegates_ anónimos e _lambda functions_
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro dum método estático
+    - análise do código gerado quando se usa um _delegate_ anónimo dentro de métodos estáticos e de instância; captura de contexto
+
+- Interfaces `IEnumerable<T>` e `IEnumerator<T>`; Tradução para IL do código `foreach` sobre um enumerável
+- Interface `IDisposable`; 
+- Primitiva `using`; código IL gerado quando se usa esta primitiva
+- Iteradores _eager_ e _lazy_; keyword `yield`; corrotinas
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [The reason why IEnumerator extends IDisposable](https://blogs.msdn.microsoft.com/kcwalina/2005/01/07/the-reason-why-ienumerator-extens-idisposable/)
 
 Semana 13 - Aula 34 - 26/Mai/2020
 ====================================
