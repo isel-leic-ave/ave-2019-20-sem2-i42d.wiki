@@ -398,6 +398,7 @@ Semana 13 - Aula 32 e 33 - 25/Mai/2020
 - Interface `IDisposable`; 
 - Primitiva `using`; código IL gerado quando se usa esta primitiva
 - Iteradores _eager_ e _lazy_; keyword `yield`; corrotinas
+- **T.P.C.** - Resolver exercícios 13 e 14 no Wiki **Exercícios** 
 
 Leitura:
 
