@@ -443,6 +443,10 @@ Semana 14 - Aula 37 - 2/Jun/2020
 
 - Aula Prática para apoio ao 3.º Trabalho
 
+Semana 14 - 4/Mai/2020 - 17:00-18:30
+====================================
+
+- Aula de dúvidas para apoio ao 3.º Trabalho
 
 
 Semana 15 - Aula 38 e 39 - 8/Jun/2020
@@ -468,5 +472,17 @@ Leitura:
 - [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
 - [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
 - [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
+
+
+Semana 15 - Aula 40 - 9/Jun/2020
+====================================
+- Introdução ao estudo do _Garbage Collector_; o _Heap_; organização em gerações; _root references_; 
+Finalização de objetos; Finalização implícita (método `Finalize`)
+  - Aspetos de desempenho de `Finalize`; Finalização explícita (método `Dispose`); Padrão _disposable_; método `GC.SuppressFinalize`
+  - Interface `IDisposable`; libertação de recursos nativos (_unmanaged_), como _file handles_ e _BD handles_ usando `IDisposable.Dispose()`, e libertação de recursos _managed_, como memória dos objetos pelo _Garbage Collector_
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Secções 21.1 e 2 Managed Heap; Secção 21.3 Special Cleanup
 
 
