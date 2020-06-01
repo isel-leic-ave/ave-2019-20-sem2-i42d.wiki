@@ -417,7 +417,56 @@ Semana 13 - 28/Mai/2020 - 17:00-18:30
 
 - Aula de dúvidas para apoio ao 3.º Trabalho
 
+Semana 14 - Aula 35 e 36 - 1/Jun/2020
+====================================
+
+- Iteradores _eager_ e _lazy_; keyword `yield`; corrotinas; aspetos de implementação de iteradores que usam construção `yield`
+- Exemplos usando iteradores
+- Métodos de extensão. Tipos anónimos. Tipificação implícita de variáveis locais (_keyword_ `var`)
+  - Exercícios: Métodos de extensão `Append`, `Select` e `SelectMany` de `IEnumerable<T>`
+captura de contexto
+- Co-variância e contra-variância de _delegates_
+
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 17 Delegates
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 10 Properties
+- MSDN
+- [Select example](https://docs.microsoft.com/en-us/dotnet/api/system.linq.enumerable.select?view=netcore-3.1)
+- [SelectMany example](https://msdn.microsoft.com/en-us/library/bb534336(v=vs.110).aspx)
 
 
+
+Semana 14 - Aula 37 - 2/Jun/2020
+====================================
+
+- Aula Prática para apoio ao 3.º Trabalho
+
+
+
+Semana 15 - Aula 38 e 39 - 8/Jun/2020
+====================================
+
+- Co-variância e contra-variância de _delegates_ (conclusão)
+- Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão
+- Introdução ao estudo dos Genéricos
+  - tipos e métodos genéricos
+  - constrangimentos usando cláusula `where`
+  - _Open_ e _closed types_
+  - _Arrays_ genéricos
+  - Tipos e métodos genéricos
+  - _Delegates_ genéricos
+- Exercícios: `PrintValuesUnder10`, `PrintValuesUnderLimit`; exercícios usando _delegates_ genéricos `(TOut Converter<TIn, TOut>(TIn i, TOut, o)`, `void Predicate<T>(T t)`)
+- Implementação de genéricos na CIL
+- Tipos anuláveis (_nullable value types_); exemplos
+- Comparação de implementação de genéricos C# vs. Genéricos Java vs. _templates_ C++
+  
+Leitura:
+
+- Jeffrey Richter's "CLR via C# 4th edition", Cap. 12 Generics
+- [http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/](http://mattwarren.org/2017/05/08/Arrays-and-the-CLR-a-Very-Special-Relationship/) 
+- [https://stackoverflow.com/questions/5968708/why-array-implements-ilist#](https://stackoverflow.com/questions/5968708/why-array-implements-ilist#) 
+- [https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c](https://stackoverflow.com/questions/4482557/what-interfaces-do-all-arrays-implement-in-c) 
 
 
