@@ -453,6 +453,9 @@ Semana 15 - Aula 38 e 39 - 8/Jun/2020
 ====================================
 
 - Co-variância e contra-variância de _delegates_ (conclusão)
+- Exercício usando métodos de extensão: 
+  - métodos `Where` e `First` de `IEnumerable<T>`
+  - Análise da interação de chamadas `MoveNext` de iteradores `yield` encadeados
 - Expressões de interrogação usando LINQ (_Language Integrated Query_) e sua representação usando métodos de extensão
 - Introdução ao estudo dos Genéricos
   - tipos e métodos genéricos
